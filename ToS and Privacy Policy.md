@@ -1,5 +1,5 @@
 
-# Terms of Service & Information
+# Terms of Service & Privacy Policy
 
 ## Welcome to the Inter-Server Hub ("I-SH")
 
