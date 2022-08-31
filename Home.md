@@ -1,4 +1,4 @@
-# Welcome to the AgentBlack Banlist - Wiki
+# Welcome to the Inter-Server Hub - Wiki
 
 Here you can find some useful information that is not retained within the bot. If there is missing anything or you have any quesitons, feel free to join our [Discord server](https://discord.gg/p9fbBAjbnh).
 
