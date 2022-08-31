@@ -1,7 +1,7 @@
 
 # Commands
 
-Here we go in depth of every command and what arguments are needed. The commands are sorted after importance with the least important one at the top and the most critical one at the bottom. To check what commands you can actually run, please refer to the [Permission Overview](https://github.com/FlippedCodes/I-SH/wiki/Bot---Permission-overview).
+Here we go in depth of every command and what arguments are needed. The commands are sorted after importance with the least important one at the top and the most critical one at the bottom. To check what commands you can actually run, please refer to the [Permission Overview](https://github.com/FlippedCodes/I-SH/wiki/Permission-overview).
 
 Required arguments are outlined with `<>` brackets and optional arguments are outlined with `[]` brackets. Please also note, that your prefix may vary in the server you are using the command. Here we use simply the default prefix: `/`
 Example: `/maincomamnd subcommand <requieredArgument> [optionalArgument]`
