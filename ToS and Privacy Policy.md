@@ -1,57 +1,53 @@
+
 # Terms of Service & Information
 
 ## Welcome to the Inter-Server Hub ("I-SH")
 
-This bot ("service") alongside with a server is the hub for discussing bans, new features, suggestions, and having a little fun.
-These Terms of Service are in place to protect the discord bot and it's server as well as the users part of it and the content the bot is holding.
+This bot ("service") is to link channels, from different discord servers, together.
+These Terms of Service are in place to protect the discord application, it's server, users part of it and the content the bot is holding.
 
-## Discord ToS
+## Declining service and Reporting
 
-In order to take part in our service, your server must also follow Discord’s Terms of Service.
+### Guidelines of I-SH
 
-## Discord Bot
+Every server team is responsible to enforce the following guidelines.
+Reasons are, but not limited to:
 
-### General information
+- Disobeying the Terms of Service of this application
+- Disobeying the Terms of Service of Discord
+- Disobeying the Community Guidelines of Discord
+- Abusing the application in any way (using multiple accounts to register more hubs, spam channels, ...)
+- Abusing the reporting feature
 
-To take part in the Association, the Discord bot “Agent Black” needs to be added to your Discord server. The bot comes with its own role. It is advised to not temper with it as it will affect the performance and proper usage of the bot.
-Bug updates as well as new bot features get announced in the Discord Server and via Broadcasing messages through the bot itself. Those features can be suggested by the Associates in the server.
+### Reporting
 
-### Banlist export
+If servers and their team fail to enforce the above guidelines, so the following points may apply.
 
-You may not export the ban list from the bot in any way, shape, or form. This will be done for you upon asking the current bot owner. The data collected is stored only in the DB and either given out via the AB Discord Bot or through a DB export of your own server bans in the form of a CSV-File.
+#### Users
 
-### Data collection
+If a message from a user is being reported, depending on the severity, the team of I-SH can decide to completely ban the individual from using the application.
+Messages can be reported with "/report" and providing a message ID. Unless they are false reports, there is no limit on how many messages for one issue get reported.
+
+#### Servers
+
+If a server is being reported to use the bot to cause harm on the platform, the team of I-SH can decide to completely ban the hub and the individual servers from using the application. Furthermore, depending on the severity, servers could be reported to the Trust and Safety Team of Discord.
+To report servers, please do so in our Discord server.
+
+## Data collection
 
 Bot collects the following data with reason:
 
-- Bans with reason their respective servers: Main feature of the bot
-- User Tags to user ID association: Used to reverse Search old and current user tags to their respective ID
-- Server names, server IDs, channel IDs and role IDs: Needed to make sure Servers are part of the association. It's an extra security feature to prevent unauthorized usage.
+- User IDs: To authorize owners of a hub; blacklisted users from using the service.
+- Server IDs and channel IDs: Relocate the joined channel and post messages
 - Punishment reasons and timings: Are used for the punishment system
-- User provided warn reasons: Warning system
+- Username, message, server name, server invite: Temporarily collected, when a message gets reported.
 
 All information stored in the database is only used purely to make the bot operational. We do not sell any data, that gets collected.
 
 ### Data sharing
 
-The following data gets shared across Discord for other server mod-teams to look into and maybe ask questions about it in the partnership server:
+Currently, no data is shared with any 3-rd party.
 
-- Bans with reasons
-- Warns with reasons
-- Server Names
-- Server IDs
-- Punishment reasons and timings
+## Open Source License
 
-## Partnership and Server
-
-### Partnering with Agent Black Association
-
-If you decide to partner with the Agent Black ("AB") Association, you agree to these Terms of Service. If these Terms are violated, broken or exploited, it may result in restricted usage or even a partnership termination.
-
-### Terminating the partnership and bot usage
-
-The partnership can be terminated by voting from other servers or by the AB staff.
-If your server is leaving the ABA the owner is obligated to remove the bot from their server and leave the ABA-server.
-**The ABA gets to keep all bans and the server name, that the bot recorded while it was on the server!**
-If the owner of the server wants to have their data removed, they can request it by the owner of ABA on their [Discord server](https://discord.gg/p9fbBAjbnh)
-If no ToS violation have occurred a re-entry of the server can be established without any further. If a violation caused a termination of the partnership, a vote among the other partnered servers and/or AB staff can be casted in order to decide, if a re-entry of the server in question is reasonable.
+The License for the code itself can be found in the source code's root directory.
