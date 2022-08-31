@@ -31,7 +31,7 @@ Messages can be reported with "/report" and providing a message ID. Unless they 
 #### Servers
 
 If a server is being reported to use the bot to cause harm on the platform, the team of I-SH can decide to completely ban the hub and the individual servers from using the application. Furthermore, depending on the severity, servers could be reported to the Trust and Safety Team of Discord.
-To report servers, please do so in our Discord server.
+To report servers, please do so in our [Discord server](https://discord.gg/p9fbBAjbnh).
 
 ## Data collection
 
