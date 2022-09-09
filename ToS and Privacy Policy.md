@@ -50,7 +50,7 @@ I-SH collects the following data with reason:
 
 - Message, username, server name, server invite: Other Discord server/services a hub connects to
 
-The following data can be deleted upon removal of the sent message of a connected channel.
+The following data can be deleted upon removal of the send message of a connected channel.
 
 ## Open Source License
 
