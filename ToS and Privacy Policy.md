@@ -35,7 +35,7 @@ To report servers, please do so in our [Discord server](https://discord.gg/p9fbB
 
 ## Data collection
 
-Bot collects the following data with reason:
+I-SH collects the following data with reason:
 
 - User IDs: To authorize owners of a hub; blacklisted users from using the service.
 - Server IDs and channel IDs: Relocate the joined channel and post messages
@@ -46,7 +46,11 @@ All information stored in the database is only used purely to make the bot opera
 
 ### Data sharing
 
-Currently, no data is shared with any 3-rd party.
+I-SH collects the following data with reason:
+
+- Message, username, server name, server invite: Other Discord server/services a hub connects to
+
+The following data can be deleted upon removal of the sent message of a connected channel.
 
 ## Open Source License
 
