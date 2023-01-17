@@ -13,7 +13,7 @@ By using our Services, you are agreeing to these terms. Please read the [Terms o
 
 ## 2. Adding the Bot
 
-You can add the bot [with this link](https://discord.com/api/oauth2/authorize?client_id=701851542692692101&permissions=536882176&scope=applications.commands%20bot).
+You can add the bot [with this link](https://discord.com/api/oauth2/authorize?client_id=701851542692692101&permissions=536882177&scope=bot%20applications.commands).
 
 > The bot comes with its own role. Please do not temper with it unless told to with future updates. This may impact the usability of the bot.
 
