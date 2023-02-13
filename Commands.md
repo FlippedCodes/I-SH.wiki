@@ -8,7 +8,7 @@ Example: `/maincomamnd subcommand <requieredArgument> [optionalArgument]`
 
 ## Help
 
-Shows a list of commands.
+Shows invite to support server.
 
 `/help`
 
@@ -24,11 +24,23 @@ Displays some information about the bot.
 
 `/about`
 
+## ToS
+
+Get a link for the ToS.
+
+`/tos`
+
 ## Changelog
 
 Repost the changelog for the current version.
 
 `/changelog`
+
+## Report Message
+
+Report a message to the Devs.
+
+`/report <message ID>`
 
 ## Hub
 
@@ -36,29 +48,65 @@ The main command of the bot: Manage your hubs.
 
 Add a new hub.
 
-`/guild register <hubname>`
+`/hub register <hubname>`
+
+Transfer a hub to another user.
+
+`/hub transfer <hubname> <user>`
 
 Delete a hub and destroy the link between all channels.
 
-`/guild delete <hubname>`
+`/hub delete <hubname>`
 
 See all the hubs you own and what they are called.
 
-`/guild list`
+`/hub list`
+
+List a guilds that use the hub.
+
+`/hub listservers`
+
+Rename a hub and generate a new invite.
+
+`/hub rename <hubname> <newhubname>`
 
 Add the channel, it is run in, to a hub.
 
-`/guild join <hubname>`
+`/hub join <hubname>`
+
+Kick a guild from a hub.
+
+`/hub kick <hubname> <guild>`
 
 Disconnect a channel from its hub.
 
-`/guild leave`
+`/hub leave`
+
+## Block User
+
+Manage blocked users from your guild.
+
+Block a user from your guild.
+
+`/blockuser add <user> <reason>`
+
+Pardon a user from your guild.
+
+`/blockuser remove <user>`
+
+See all the users that are blocked from your guild.
+
+`/blockuser list`
+
+Check, if a user is blocked from using the hub.
+
+`/blockuser search <user>`
 
 ## Broadcast
 
 Broadcasts a message to all servers log channels. Mostly used to announce new bot versions. [OWNER ONLY]
 
-`/adminbroadcast <message>`
+`/broadcast <message>`
 
 ## Eval
 
