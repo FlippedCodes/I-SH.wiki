@@ -37,9 +37,9 @@ To report servers, please do so in our [Discord server](https://discord.gg/p9fbB
 
 I-SH collects the following data with reason:
 
-- User IDs: To authorize owners of a hub; blacklisted users from using the service.
+- User IDs: To authorize owners of a hub; blocked users from using the service.
 - Server IDs and channel IDs: Relocate the joined channel and post messages
-- Punishment reasons and timings: Are used for the punishment system
+- Punishment reasons: Are used for the block system
 - Username, message, server name, server invite: Temporarily collected, when a message gets reported.
 
 All information stored in the database is only used purely to make the bot operational. We do not sell any data, that gets collected.
