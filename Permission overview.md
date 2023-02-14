@@ -8,7 +8,6 @@ These commands are seen as non-critical and can be run by everyone.
 
 - `hub register`
 - `hub list`
-- `hub listservers`
 - `help`
 - `ping`
 - `changelog`
@@ -36,6 +35,7 @@ These commands require Ban Members permissions to run.
 
 A hub owner is the user that created the a hub.
 
+- `hub listservers`
 - `hub rename`
 - `hub kick`
 - `hub transfer`
